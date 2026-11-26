@@ -1,0 +1,4 @@
+524216ce1260da4f369031c0de658b20c0d818b77af6cddbf4343a3262694d31  bistlab-q4b-sft-Q4_K_M.gguf
+64915ab83e0f3e5de834f3e14785d3434975adb52b4b5fd8b6d25493972aaf57  bistlab-q4b-sft-Q4_K_M.gguf.part0
+692e0dd0e00e4dba9d16fbf4f9da487f690984da78c08a385da1e606927fc779  bistlab-q4b-sft-Q4_K_M.gguf.part1
+4b9f665083d405a81ac2fd086e7a304eb50b7faa7a8b4ec4d738860ec4567aee  adapter_model.safetensors
